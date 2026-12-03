@@ -69,7 +69,6 @@ const Preloader = () => {
         progress.set(0);
 
         const tick = (now: number) => {
-            // Waktu maju sedikit demi sedikit, jadi lag tidak membuat angka melompat.
             elapsed += Math.min(Math.max(now - last, 0), MAX_FRAME_STEP);
             last = now;
 
@@ -78,7 +77,6 @@ const Preloader = () => {
 
             const value = Math.min(easeInOut(ratio), ceiling) * 100;
             progress.set(value);
-            // React melewati render kalau nilainya sama.
             setDisplay(Math.round(value));
 
             const timedOut = now - startedAt >= MAX_DURATION;
@@ -105,7 +103,6 @@ const Preloader = () => {
             if (cancelled) return;
 
             startTimeout = window.setTimeout(() => {
-                // Timer baru dihitung dari frame pertama.
                 frame = requestAnimationFrame((now) => {
                     startedAt = now;
                     last = now;
@@ -133,7 +130,7 @@ const Preloader = () => {
         <motion.div
             role="status"
             aria-label="Loading portfolio"
-            className="fixed inset-y-0 left-0 -right-6 z-300 select-none overscroll-none"
+            className="fixed inset-y-0 left-0 -right-6 z-300 select-none w-full overscroll-none"
         >
             {/* Tirai: tiga kolom dengan gradient vertikal yang sama,
                 jadi tidak ada garis sambung antar kolom. */}
@@ -170,7 +167,7 @@ const Preloader = () => {
                 className="absolute inset-0 flex flex-col justify-between px-6 py-6 sm:px-10 sm:py-8"
             >
                 {/* Atas */}
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex items-center sm:items-start justify-between gap-4">
                     <span
                         className="text-xl font-bold italic tracking-tight text-white sm:text-2xl"
                         style={{ fontFamily: "'ClashDisplay-Semibold'" }}
