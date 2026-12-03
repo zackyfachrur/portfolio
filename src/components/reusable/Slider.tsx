@@ -1,12 +1,10 @@
-// import type { JSX } from 'react';
-import { Navigation, A11y, Autoplay } from 'swiper/modules';
-import { Swiper, SwiperSlide } from 'swiper/react';
-// import { type ReactNode } from 'react';
+import { Navigation, A11y, Autoplay } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
 
 type SliderProps = {
-    Item?: Array<string>,
-    className: string
-}
+    Item?: Array<string>;
+    className: string;
+};
 
 const Slider = ({ Item, className }: SliderProps) => {
     return (
@@ -14,23 +12,32 @@ const Slider = ({ Item, className }: SliderProps) => {
             <Swiper
                 modules={[Navigation, A11y, Autoplay]}
                 spaceBetween={0}
-                slidesPerView={5}
+                slidesPerView={2}
                 loop={true}
                 speed={5000}
-                autoplay={{ delay: 0, disableOnInteraction: false, pauseOnMouseEnter: true }}
+                breakpoints={{
+                    480: { slidesPerView: 3 },
+                    768: { slidesPerView: 4 },
+                    1024: { slidesPerView: 5 },
+                }}
+                autoplay={{
+                    delay: 0,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                }}
             >
                 {Item?.map((item, index) => (
                     <SwiperSlide
                         key={index}
-                        className="text-white drop-shadow-xl font-medium rounded-2xl flex items-center gap-2"
+                        className="flex items-center gap-2 rounded-2xl font-medium text-white drop-shadow-xl"
                     >
-                        <i className="ri-circle-fill pr-32 text-sm"></i>
+                        <i className="ri-circle-fill pr-6 text-xs sm:pr-12 sm:text-sm lg:pr-24" />
                         {item}
                     </SwiperSlide>
                 ))}
             </Swiper>
         </div>
-    )
-}
+    );
+};
 
 export default Slider;

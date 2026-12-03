@@ -12,9 +12,13 @@
                 "Web Application"
             ],
             "project-thumbnail": [
-                "../../public/assets/images/project/paragata-project.png",
-                "../../public/assets/images/project/paragata-project-1.jpg",
-                "../../public/assets/images/project/paragata-project-2.jpg"
+                "../../public/assets/images/project/restaurant-project.jpg",
+                "../../public/assets/images/project/restaurant-project-1.jpg",
+                "../../public/assets/images/project/restaurant-project-2.jpg",
+                "../../public/assets/images/project/restaurant-project-3.jpg",
+                "../../public/assets/images/project/restaurant-project-4.jpg",
+                "../../public/assets/images/project/restaurant-project-5.jpg",
+                "../../public/assets/images/project/restaurant-project-6.jpg"
             ]
         },
         {
@@ -31,7 +35,8 @@
             "project-thumbnail": [
                 "../../public/assets/images/project/exalna-project.jpg",
                 "../../public/assets/images/project/exalna-project-1.jpg",
-                "../../public/assets/images/project/exalna-project-3.jpg"
+                "../../public/assets/images/project/exalna-project-3.jpg",
+                "../../public/assets/images/project/exalna-project-4.jpg"
             ]
         },
         {
@@ -46,9 +51,10 @@
                 "Management System"
             ],
             "project-thumbnail": [
-                "../../public/assets/images/project/cafe-management-project.jpg",
-                "../../public/assets/images/project/cafe-management-project-1.jpg",
-                "../../public/assets/images/project/cafe-management-project-2.jpg"
+                "../../public/assets/images/project/warnet-project.jpg",
+                "../../public/assets/images/project/warnet-project-1.jpg",
+                "../../public/assets/images/project/warnet-project-2.jpg",
+                "../../public/assets/images/project/warnet-project-3.jpg"
             ]
         },
         {
@@ -63,9 +69,12 @@
                 "Blockchain"
             ],
             "project-thumbnail": [
-                "../../public/assets/images/project/stick-chain-project.jpg",
-                "../../public/assets/images/project/stick-chain-project-1.jpg",
-                "../../public/assets/images/project/stick-chain-project-2.jpg"
+                "../../public/assets/images/project/stickchain-project.jpg",
+                "../../public/assets/images/project/stickchain-project-1.jpg",
+                "../../public/assets/images/project/stickchain-project-2.jpg",
+                "../../public/assets/images/project/stickchain-project-3.jpg",
+                "../../public/assets/images/project/stickchain-project-4.jpg",
+                "../../public/assets/images/project/stickchain-project-5.jpg"
             ]
         },
         {
@@ -80,9 +89,48 @@
                 "Branding"
             ],
             "project-thumbnail": [
-                "../../public/assets/images/project/pring-astula-project.jpg",
-                "../../public/assets/images/project/pring-astula-project-1.jpg",
-                "../../public/assets/images/project/pring-astula-project-2.jpg"
+                "../../public/assets/images/project/pringastula-project.jpg",
+                "../../public/assets/images/project/pringastula-project-1.jpg",
+                "../../public/assets/images/project/pringastula-project-2.jpg",
+                "../../public/assets/images/project/pringastula-project-3.jpg"
+            ]
+        },
+        {
+            "project-title": "Izzistay - A Modern Travel Booking Platform with Seamless User Experience and Efficient Management",
+            "project-type": "Travel Booking",
+            "project-role": "Full-Stack Developer",
+            "project-year": 2024,
+            "project-category": [
+                "Software",
+                "Branding",
+                "Management System",
+                "Web Application"
+            ],
+            "project-thumbnail": [
+                "../../public/assets/images/project/izzistay-project.jpg",
+                "../../public/assets/images/project/izzistay-project-1.jpg",
+                "../../public/assets/images/project/izzistay-project-2.jpg",
+                "../../public/assets/images/project/izzistay-project-3.jpg",
+                "../../public/assets/images/project/izzistay-project-4.jpg"
+            ]
+        },
+        {
+            "project-title": "Sampahcerdas - A Waste Management Platform with Smart Tracking and Efficient Operations for a Cleaner Environment",
+            "project-type": "Waste Management",
+            "project-role": "Full-Stack Developer",
+            "project-year": 2024,
+            "project-category": [
+                "Software",
+                "Branding",
+                "Management System",
+                "Web Application"
+            ],
+            "project-thumbnail": [
+                "../../public/assets/images/project/sampahcerdas-project.jpg",
+                "../../public/assets/images/project/sampahcerdas-project-1.jpg",
+                "../../public/assets/images/project/sampahcerdas-project-2.jpg",
+                "../../public/assets/images/project/sampahcerdas-project-3.jpg",
+                "../../public/assets/images/project/sampahcerdas-project-4.jpg"
             ]
         }
     ]

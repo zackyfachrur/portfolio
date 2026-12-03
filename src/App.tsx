@@ -1,27 +1,34 @@
-// ================= Library
+import { Route, Routes } from "react-router-dom";
 
-
-// ================= Pages
-import HomeSection from "./pages/HomeSection"
-import ProjectSection from "./pages/ProjectSection"
-import ExperienceSection from "./pages/ExperienceSection"
-import Navbar from "./components/Navbar"
-import CustomCursor from "./components/CustomCursor"
-import ServiceSection from "./pages/ServiceSection"
+import CustomCursor from "./components/CustomCursor";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+import Preloader from "./components/Preloader";
+import RouteTransition from "./components/RouteTransition";
+import HomePage from "./pages/HomePage";
+import ProjectPreviewPage from "./pages/ProjectPreviewPage";
 
 function App() {
+    return (
+        <>
+            <CustomCursor />
+            <Navbar />
 
-  return (
-    <>
-      <CustomCursor />
-      <Navbar />
-      <HomeSection />
-      <ServiceSection />
-      <ExperienceSection />
-      <ProjectSection />
+            <main className="relative flex-1">
+                <Routes>
+                    <Route path="/" element={<HomePage />} />
+                    <Route path="/project/:slug" element={<ProjectPreviewPage />} />
+                    <Route path="*" element={<HomePage />} />
+                </Routes>
+            </main>
 
-    </>
-  )
+            <Footer />
+            <ScrollToTop />
+            <RouteTransition />
+            <Preloader />
+        </>
+    );
 }
 
-export default App
+export default App;
