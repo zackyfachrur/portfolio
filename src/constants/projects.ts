@@ -131,26 +131,26 @@ export const projects: Project[] = [
         techStack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
         images: PringastulaImages,
     },
+    // {
+    //     id: 5,
+    //     slug: "restaurant-management-system",
+    //     name: "Restaurant Management System",
+    //     description:
+    //         "A modern restaurant management system for efficient operations and customer service.",
+    //     challenge:
+    //         "The restaurant struggled with manual order tracking, an unorganized menu, and slow checkout process, leading to longer wait times and occasional order mistakes.",
+    //     solution:
+    //         "Built a management system covering digital menu handling, secure staff authentication, order processing with an integrated cart, and payment handling to speed up service and reduce errors.",
+    //     role: "Full-stack Developer",
+    //     duration: "2.5 Months",
+    //     year: "2025",
+    //     client: "Local Restaurant Business",
+    //     category: ["Management Food Menu", "Authentication", "Payment Order", "Cart"],
+    //     techStack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
+    //     images: RestaurantImages,
+    // },
     {
         id: 5,
-        slug: "restaurant-management-system",
-        name: "Restaurant Management System",
-        description:
-            "A modern restaurant management system for efficient operations and customer service.",
-        challenge:
-            "The restaurant struggled with manual order tracking, an unorganized menu, and slow checkout process, leading to longer wait times and occasional order mistakes.",
-        solution:
-            "Built a management system covering digital menu handling, secure staff authentication, order processing with an integrated cart, and payment handling to speed up service and reduce errors.",
-        role: "Full-stack Developer",
-        duration: "2.5 Months",
-        year: "2025",
-        client: "Local Restaurant Business",
-        category: ["Management Food Menu", "Authentication", "Payment Order", "Cart"],
-        techStack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
-        images: RestaurantImages,
-    },
-    {
-        id: 6,
         slug: "sampah-cerdas-system",
         name: "Sampah Cerdas System",
         description:
@@ -168,7 +168,7 @@ export const projects: Project[] = [
         images: SampahCerdasImages,
     },
     {
-        id: 7,
+        id: 6,
         slug: "izzistay-booking-system",
         name: "Izzistay Booking System",
         description:
