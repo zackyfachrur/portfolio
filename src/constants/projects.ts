@@ -32,15 +32,15 @@ const PringastulaImages = [
     image("pringastula-project-3.jpg"),
 ];
 
-const RestaurantImages = [
-    image("restaurant-project.jpg"),
-    image("restaurant-project-1.jpg"),
-    image("restaurant-project-2.jpg"),
-    image("restaurant-project-3.jpg"),
-    image("restaurant-project-4.jpg"),
-    image("restaurant-project-5.jpg"),
-    image("restaurant-project-6.jpg"),
-];
+// const RestaurantImages = [
+//     image("restaurant-project.jpg"),
+//     image("restaurant-project-1.jpg"),
+//     image("restaurant-project-2.jpg"),
+//     image("restaurant-project-3.jpg"),
+//     image("restaurant-project-4.jpg"),
+//     image("restaurant-project-5.jpg"),
+//     image("restaurant-project-6.jpg"),
+// ];
 
 const SampahCerdasImages = [
     image("sampahcerdas-project.jpg"),
