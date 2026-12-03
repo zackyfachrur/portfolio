@@ -5,7 +5,7 @@ const CustomCursor = () => {
 
     return (
         <div
-            className="custom-cursor"
+            className="custom-cursor hidden sm:block"
             style={{
                 left: `${position.x}px`,
                 top: `${position.y}px`,

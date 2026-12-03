@@ -3,6 +3,11 @@
 
 
 
+html {
+  /* Cadangkan ruang scrollbar agar layout tidak bergeser saat menu full-screen dibuka. */
+  scrollbar-gutter: stable;
+}
+
 :root {
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -51,6 +56,15 @@ body {
   scroll-behavior: smooth;
   color: white;
   overflow-x: hidden;
+}
+
+@keyframes marquee {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
 }
 
 /* * {

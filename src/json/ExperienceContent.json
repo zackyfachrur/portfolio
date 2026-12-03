@@ -1,58 +1,32 @@
 [
     {
         "id": 1,
-        "role": "Senior Frontend Engineer",
-        "company": "Vercel",
-        "period": "2023 — Present",
+        "role": "Software Engineer",
+        "company": "Birohmatika.com",
+        "period": "September 2025 — Present",
         "type": "Full-time",
-        "description": "Led the redesign of the dashboard UI, improving performance by 40%. Built a component library adopted across 12 internal products.",
+        "description": "Developed booking, waste tracking, clinic management system, point of sales, and QR-based restaurant ordering applications, improving operational efficiency by up to 30%. Reduced critical bugs by 40% across 3 production applications.",
         "tags": [
-            "React",
-            "Next.js",
+            "React.js",
+            "SvelteKit",
             "TypeScript",
-            "Tailwind"
+            "Tailwind",
+            "PHP Laravel",
+            "C# Blazor",
+            "Go Fiber"
         ]
     },
     {
         "id": 2,
-        "role": "UI Engineer",
-        "company": "Linear",
-        "period": "2021 — 2023",
-        "type": "Full-time",
-        "description": "Owned the issue tracking interface end-to-end. Implemented drag-and-drop kanban boards and real-time collaboration with WebSockets.",
-        "tags": [
-            "React",
-            "GraphQL",
-            "Framer Motion",
-            "Radix UI"
-        ]
-    },
-    {
-        "id": 3,
-        "role": "Frontend Developer",
+        "role": "Web Developer",
         "company": "Freelance",
-        "period": "2019 — 2021",
+        "period": "January 2024 — September 2025",
         "type": "Contract",
         "description": "Delivered 20+ client projects spanning landing pages, SaaS dashboards, and e-commerce storefronts.",
         "tags": [
-            "Vue",
-            "GSAP",
-            "Nuxt.js",
-            "Figma"
-        ]
-    },
-    {
-        "id": 4,
-        "role": "Junior Developer",
-        "company": "Tokopedia",
-        "period": "2017 — 2019",
-        "type": "Full-time",
-        "description": "Maintained product listing features for one of Indonesia's largest e-commerce platforms. Optimized mobile web performance.",
-        "tags": [
-            "JavaScript",
-            "Vue",
-            "PHP",
-            "MySQL"
+            "React.js",
+            "Vue.js",
+            "PHP Laravel"
         ]
     }
 ]
